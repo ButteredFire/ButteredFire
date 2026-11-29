@@ -19,11 +19,12 @@ Like what I'm doing? A [sponsor](https://github.com/sponsors/ButteredFire) would
 
 ### Flagship Project: [Astrocelerate](https://github.com/ButteredFire/Astrocelerate)
 
-**Astrocelerate** is a free, open-source, scientifically rigorous orbital mechanics and spaceflight platform written in **C++20** and **Vulkan** (integrating NASA's CSPICE toolkit for ephemeris and coordinate transforms).
+**Astrocelerate** is an orbital mechanics and mission planning simulator written in **C++20** and **Vulkan**. It exists to accomplish a singular mission: to give the world a free, open-source, scientifically rigorous, and intuitive platform to make astrodynamics simulations and design missions.
 
 - **The Core Proposition:** Traditional aerospace tools like NASA's GMAT or FreeFlyer rely on proprietary text-based scripting with limited plugin ecosystems, creating a steep barrier to entry. Astrocelerate makes mission "what-ifs" frictionless to prototype, simulate, and validate by adapting visual scripting as its core simulation language, lowering the learning curve by orders of magnitude and making scripts shareable as modular plugins.
 - **AstroAssembly & Custom 32-Bit VM:** Rather than interpreting node graphs directly, Astrocelerate compiles visual scripts down to **AstroAssembly**, a custom Turing-complete, RISC-like bytecode language with a documented ISA. Scripts execute on a bit-optimized **32-bit Big-Endian Virtual Machine** engineered for deterministic, low-overhead runtime execution across diverse simulation workloads.
 - **Engine Architecture:** Built for modularity and extensibility, in subsystems such as sparse-set ECS, multithreaded execution, immediate-mode GUI, and Vulkan resource trees.
+- **Fidelity:** Uses NASA's CSPICE toolkit for ephemeris and coordinate transforms, and validated algorithms from gold-standard sources like David A. Vallado's *Fundamentals of Astrodynamics and Applications*. Simulation output is verified against NASA's General Mission Analysis Tool (GMAT).
 
 ---
 
