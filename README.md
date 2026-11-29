@@ -19,11 +19,11 @@ Like what I'm doing? A [sponsor](https://github.com/sponsors/ButteredFire) would
 
 ### Flagship Project: [Astrocelerate](https://github.com/ButteredFire/Astrocelerate)
 
-**Astrocelerate** is a free, open-source, scientifically rigorous orbital mechanics and spaceflight platform built from the ground up in **C++20** and **Vulkan** (integrating NASA's CSPICE toolkit for ephemeris and coordinate transforms).
+**Astrocelerate** is a free, open-source, scientifically rigorous orbital mechanics and spaceflight platform written in **C++20** and **Vulkan** (integrating NASA's CSPICE toolkit for ephemeris and coordinate transforms).
 
-- **The Core Proposition:** Traditional aerospace tools like NASA's GMAT or FreeFlyer rely on proprietary text-based scripting with limited plugin ecosystems, creating a steep barrier to entry. Astrocelerate makes mission "what-ifs" frictionless to prototype, simulate, and validate by using **hot-reloaded, color-coded visual scripting** as its core simulation language, lowering the learning curve by orders of magnitude and making scripts shareable as modular plugins.
+- **The Core Proposition:** Traditional aerospace tools like NASA's GMAT or FreeFlyer rely on proprietary text-based scripting with limited plugin ecosystems, creating a steep barrier to entry. Astrocelerate makes mission "what-ifs" frictionless to prototype, simulate, and validate by adapting visual scripting as its core simulation language, lowering the learning curve by orders of magnitude and making scripts shareable as modular plugins.
 - **AstroAssembly & Custom 32-Bit VM:** Rather than interpreting node graphs directly, Astrocelerate compiles visual scripts down to **AstroAssembly**, a custom Turing-complete, RISC-like bytecode language with a documented ISA. Scripts execute on a bit-optimized **32-bit Big-Endian Virtual Machine** engineered for deterministic, low-overhead runtime execution across diverse simulation workloads.
-- **Engine Architecture:** Built around a sparse-set Entity Component System (ECS), multithreaded execution, a custom N-ary resource tree for deterministic Vulkan lifetime management, and a CMake + vcpkg + GLSL-to-SPIR-V build pipeline.
+- **Engine Architecture:** Built for modularity and extensibility, in subsystems such as sparse-set ECS, multithreaded execution, immediate-mode GUI, and Vulkan resource trees.
 
 ---
 
@@ -32,7 +32,7 @@ Like what I'm doing? A [sponsor](https://github.com/sponsors/ButteredFire) would
 While my primary focus is low-level systems, compilers/VMs, and GPU programming, I also build and maintain full-stack web applications end-to-end, spanning UI/UX design, backend APIs, databases, payment gateways, and Linux server administration:
 
 - **MicroMerchant (Sạp Số):** A Zalo Mini App designed to digitize Vietnam's informal economy, giving street vendors, local food stalls, and micro-merchants a lightweight digital storefront and neighborhood discovery platform. If this intrigues you, see [our Facebook page](https://www.facebook.com/Sap.so.26)!
-- **Yến Sào Khang Long (`yensaokhanglong.me`):** A production full-stack e-commerce web portal featuring custom storefront workflows, order management, and integrated ZaloPay payment gateway APIs. Developed in collaboration with [Nguyễn Bá Minh Tuấn](https://github.com/Hello-ItsTuaan).
+- **Yến Sào Khang Long (`yensaokhanglong.me`):** A production full-stack e-commerce web portal featuring custom storefront workflows, order management, and integrated ZaloPay payment gateway APIs. Developed in extensive collaboration with [Nguyễn Bá Minh Tuấn](https://github.com/Hello-ItsTuaan).
 
 ---
 
