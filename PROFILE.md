@@ -1,0 +1,48 @@
+# Dương Duy Nhật Minh (Minh Duong) · `@ButteredFire`
+
+<p align="left">
+  <img src="./ticker.svg" alt="Systems & Graphics Engineer · Founder of Oriviet Systems · Computer Science Valedictorian (Class of 2026), Ho Chi Minh City University of Technology (HCMUT)" width="100%" />
+</p>
+
+I build low-level software systems, custom virtual machines, and real-time rendering engines. As a staunch advocate of open-source software as humanity's highest form of digital collaboration, I believe breakthroughs happen fastest when engineers share their scaffolding openly. Through **Oriviet Systems** (formerly Oriviet Aerospace), a non-profit open-source software initiative, my mission is to build rigorous, accessible aerospace tools that help accelerate Vietnam into the Space Age.
+
+- 🔭 **Currently building:** [Astrocelerate](https://github.com/ButteredFire/Astrocelerate) — an open-source C++20 and Vulkan orbital mechanics and mission-design platform powered by a visual scripting engine and custom bytecode VM.
+- 🏛️ **Organization:** Founder at **Oriviet Systems** (Vietnam)
+- 🎓 **Education:** B.S. in Computer Science (English-taught program, Class of 2026 Valedictorian), Ho Chi Minh City University of Technology (HCMUT) · Alumni of Lê Quý Đôn High School for the Gifted (English Major)
+- 🔗 **Find me online:** [GitHub (@ButteredFire)](https://github.com/ButteredFire) · [LinkedIn](https://www.linkedin.com/in/minhduong-thechosenone/) · [YouTube (@ButteredFire)](https://www.youtube.com/@ButteredFire) · [Instagram (@minh.duong.tco)](https://www.instagram.com/minh.duong.tco/)
+
+Like what I'm doing? A [sponsor](https://github.com/sponsors/ButteredFire) would mean a lot!
+
+---
+
+### Flagship Project: [Astrocelerate](https://github.com/ButteredFire/Astrocelerate)
+
+**Astrocelerate** is a free, open-source, scientifically rigorous orbital mechanics and spaceflight platform built from the ground up in **C++20** and **Vulkan** (integrating NASA's CSPICE toolkit for ephemeris and coordinate transforms).
+
+- **The Core Proposition:** Traditional aerospace tools like NASA's GMAT or FreeFlyer rely on proprietary text-based scripting with limited plugin ecosystems, creating a steep barrier to entry. Astrocelerate makes mission "what-ifs" frictionless to prototype, simulate, and validate by using **hot-reloaded, color-coded visual scripting** as its core simulation language—lowering the learning curve by orders of magnitude and making scripts shareable as modular plugins.
+- **AstroAssembly & Custom 32-Bit VM:** Rather than interpreting node graphs directly, Astrocelerate compiles visual scripts down to **AstroAssembly**, a custom Turing-complete, RISC-like bytecode language with a documented ISA. Scripts execute on a bit-optimized **32-bit Big-Endian Virtual Machine** engineered for deterministic, low-overhead runtime execution across diverse simulation workloads.
+- **Engine Architecture:** Built around a sparse-set Entity Component System (ECS), multithreaded execution, a custom N-ary resource tree for deterministic Vulkan lifetime management, and a CMake + vcpkg + GLSL-to-SPIR-V build pipeline.
+
+---
+
+### Additional Engineering Work
+
+While my primary focus is low-level systems, compilers/VMs, and GPU programming, I also build and maintain full-stack web applications end-to-end—spanning UI/UX design, backend APIs, databases, payment gateways, and Linux server administration:
+
+- **MicroMerchant (Sạp Số):** A Zalo Mini App designed to digitize Vietnam's informal economy—giving street vendors, local food stalls, and micro-merchants a lightweight digital storefront and neighborhood discovery platform. If this intrigues you, see [our Facebook page](https://www.facebook.com/Sap.so.26)!
+- **Yến Sào Khang Long (`yensaokhanglong.me`):** A production full-stack e-commerce web portal featuring custom storefront workflows, order management, and integrated ZaloPay payment gateway APIs. Developed in collaboration with [Nguyễn Bá Minh Tuấn](https://github.com/Hello-ItsTuaan).
+
+---
+
+### Core Technical Focus
+
+- **Systems & Runtime Engineering:** C/C++, Custom Virtual Machines & Bytecode ISAs (AstroAssembly), Multithreading & Concurrency, Memory & Resource Management, Entity-Component-Systems (ECS)
+- **Graphics & Compute:** Vulkan, GLSL, Graphics & Compute Pipelines, Shaders
+- **Tooling & Full-Stack:** CMake, vcpkg, Git, Python, TypeScript, Web APIs, Payment Integrations, Linux / SSH Infrastructure
+
+---
+
+### Background & Highlights
+
+- **Academic Distinction:** Valedictorian of the Class of 2026 in Computer Science (English-taught program) at **Ho Chi Minh City University of Technology (HCMUT)**.
+- **Earlier Honors:** Top English student at **Lê Quý Đôn High School for the Gifted** (National English Competition & Southern English Olympiad medalist), scoring **8.5 IELTS** and **1580 SAT**.

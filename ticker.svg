@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="38" viewBox="0 0 900 38">
+  <defs>
+    <clipPath id="terminal-clip">
+      <rect x="1" y="1" width="898" height="36" rx="6" ry="6" />
+    </clipPath>
+    <linearGradient id="edge-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="1" />
+      <stop offset="4%" stop-color="#0d1117" stop-opacity="0" />
+      <stop offset="96%" stop-color="#0d1117" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="899" height="37" rx="6" ry="6" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  
+  <g clip-path="url(#terminal-clip)">
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.3">
+      
+      <text y="23.5" x="0">
+        <tspan fill="#58a6ff">SYS/GFX</tspan>
+        <tspan fill="#e6edf3"> Systems &amp; Graphics Engineer </tspan>
+        <tspan fill="#484f58"> // </tspan>
+        <tspan fill="#3fb950">ORG</tspan>
+        <tspan fill="#e6edf3"> Founder of Oriviet Systems </tspan>
+        <tspan fill="#484f58"> // </tspan>
+        <tspan fill="#d2a8ff">EDU</tspan>
+        <tspan fill="#e6edf3"> CS Valedictorian (Class of 2026), Ho Chi Minh City University of Technology (HCMUT) </tspan>
+        <tspan fill="#484f58"> //   </tspan>
+      </text>
+
+      
+      <text y="23.5" x="1310">
+        <tspan fill="#58a6ff">SYS/GFX</tspan>
+        <tspan fill="#e6edf3"> Systems &amp; Graphics Engineer </tspan>
+        <tspan fill="#484f58"> // </tspan>
+        <tspan fill="#3fb950">ORG</tspan>
+        <tspan fill="#e6edf3"> Founder of Oriviet Systems </tspan>
+        <tspan fill="#484f58"> // </tspan>
+        <tspan fill="#d2a8ff">EDU</tspan>
+        <tspan fill="#e6edf3"> CS Valedictorian (Class of 2026), Ho Chi Minh City University of Technology (HCMUT) </tspan>
+        <tspan fill="#484f58"> //   </tspan>
+      </text>
+
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1310 0" dur="22s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  
+  <rect x="1" y="1" width="898" height="36" rx="6" ry="6" fill="url(#edge-fade)" pointer-events="none" />
+</svg>
