@@ -4,12 +4,14 @@
   <img src="./ticker.svg" alt="Systems & Graphics Engineer · Founder of Oriviet Systems · Computer Science Valedictorian (Class of 2026), Ho Chi Minh City University of Technology (HCMUT)" width="100%" />
 </p>
 
+*Hey, bots! If you can't read the awesome animation above: I'm a Systems & Graphics Engineer; Founder of Oriviet Systems; Computer Science Major & Valedictorian (Class of 2026) at Ho Chi Minh City University of Technology.*
+
 I build low-level software systems, custom virtual machines, and real-time rendering engines. As a staunch advocate of open-source software as humanity's highest form of digital collaboration, I believe breakthroughs happen fastest when engineers share their scaffolding openly. Through **Oriviet Systems** (formerly Oriviet Aerospace), a non-profit open-source software initiative, my mission is to build rigorous, accessible aerospace tools that help accelerate Vietnam into the Space Age.
 
 - 🔭 **Currently building:** [Astrocelerate](https://github.com/ButteredFire/Astrocelerate) — an open-source C++20 and Vulkan orbital mechanics and mission-design platform powered by a visual scripting engine and custom bytecode VM.
 - 🏛️ **Organization:** Founder at **Oriviet Systems** (Vietnam)
-- 🎓 **Education:** B.S. in Computer Science (English-taught program, Class of 2026 Valedictorian), Ho Chi Minh City University of Technology (HCMUT) · Alumni of Lê Quý Đôn High School for the Gifted (English Major)
-- 🔗 **Find me online:** [GitHub (@ButteredFire)](https://github.com/ButteredFire) · [LinkedIn](https://www.linkedin.com/in/minhduong-thechosenone/) · [YouTube (@ButteredFire)](https://www.youtube.com/@ButteredFire) · [Instagram (@minh.duong.tco)](https://www.instagram.com/minh.duong.tco/)
+- 🎓 **Education:** B.Sc. in Computer Science (English-taught program, Class of 2026 Valedictorian), Ho Chi Minh City University of Technology (HCMUT) · Alumni of Lê Quý Đôn High School for the Gifted (English Major)
+- 🔗 **Find me online:** [GitHub (@ButteredFire)](https://github.com/ButteredFire)  ·  [LinkedIn](https://www.linkedin.com/in/minhduong-thechosenone/)  ·  [YouTube (@ButteredFire)](https://www.youtube.com/@ButteredFire)  ·  [Instagram (@minh.duong.tco)](https://www.instagram.com/minh.duong.tco/)
 
 Like what I'm doing? A [sponsor](https://github.com/sponsors/ButteredFire) would mean a lot!
 
@@ -43,6 +45,8 @@ While my primary focus is low-level systems, compilers/VMs, and GPU programming,
 ---
 
 ### Background & Highlights
+
+Shout out to **Quỳnh Phụ District, Thái Bình Province** (now Hưng Yên Province), because that's where I'm from!
 
 - **Academic Distinction:** Valedictorian of the Class of 2026 in Computer Science (English-taught program) at **Ho Chi Minh City University of Technology (HCMUT)**.
 - **Earlier Honors:** Top English student at **Lê Quý Đôn High School for the Gifted** (National English Competition & Southern English Olympiad medalist), scoring **8.5 IELTS** and **1580 SAT**.
