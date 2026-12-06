@@ -50,4 +50,7 @@ While my primary focus is low-level systems, compilers/VMs, and GPU programming,
 Shout out to **Quỳnh Phụ District, Thái Bình Province** (now Hưng Yên Province), because that's where I'm from!
 
 - **Academic Distinction:** Valedictorian of the Class of 2026 in Computer Science (English-taught program) at **Ho Chi Minh City University of Technology (HCMUT)**.
-- **Earlier Honors:** Top English student at **Lê Quý Đôn High School for the Gifted** (National English Competition & Southern English Olympiad medalist), scoring **8.5 IELTS** and **1580 SAT**.
+- Top English student at **Lê Quý Đôn High School for the Gifted**: National English Competition (Third-Prize Winner), Southern English Olympiad (Two-time Gold Medalist, 28th & 29th Olympiad).
+- [**First-Prize Winner (Individual Category)**](https://nss.org/healthy-space-competition-results/) of the 2025 **National Space Society** "Live in a Healthy Space" Design Contest for work on "AEROLABS: The Orbital Colonization Accelerator," the first winning submission from Vietnam in the competition's history (see details [here](https://github.com/ButteredFire/aerolabs)).
+- Recipient of the 2026 Rencontres du Vietnam "Vallet" scholarship.
+- Distinguished international standardized exam scores (8.5 IELTS Academic, 1580 Digital SAT).
